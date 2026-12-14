@@ -1,6 +1,6 @@
 
 function getWeather() {
-    const apiKey = '8ccc1e68c2be070ae654e296caa83e90';
+    const apiKey = 'YOUR_OPENWEATHERMAP_API_KEY';
     const city = document.getElementById('city').value;
 
     if (!city) {
